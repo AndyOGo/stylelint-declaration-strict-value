@@ -1473,7 +1473,7 @@ If `true`, each longhand property will also be expanded. This is only useful for
 
 #### message
 
-You can provide your [custom `message`](https://stylelint.io/user-guide/configuration/#custom-messages) string, it will interpolate the `${types}`, `${value}` and `${property}` placeholders, like:
+You can provide your [custom `message`](https://stylelint.io/user-guide/configure/#message) string, it will interpolate the `${types}`, `${value}` and `${property}` placeholders, like:
 
 ```js
 // .stylelintrc
